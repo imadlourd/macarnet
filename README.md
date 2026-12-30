@@ -16,6 +16,12 @@
 
 [Website](https://macarnet.pages.dev) · [Releases](https://github.com/imadlourd/macarnet/releases) · [Install guide](#install) · [Build from source](#build-from-source)
 
+<br>
+
+<a href="docs/readme/macarnet-launch.mp4"><img src="docs/readme/demo.gif" alt="maCarnet in 10 seconds: save a recipe from a link, cook it one big step at a time, rate it in the diary" width="100%"></a>
+
+<sub>Click the animation for the full-quality video.</sub>
+
 </div>
 
 ## Why maCarnet
