@@ -169,3 +169,7 @@ All text and recipe words live in one language module, so another language means
 ## Feedback
 
 Found a bug or want a feature? [Open an issue](https://github.com/imadlourd/macarnet/issues).
+
+## License
+
+maCarnet is free and open source under the [MIT License](LICENSE).
